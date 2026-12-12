@@ -23,6 +23,9 @@ global.CBplayerSha = 0;
 CBplayerX = 0;
 CBplayery = 0;
 
+global.CB_speed = 2;
+global.CB_stride = 3;
+
 //basic four point direction//
 
 NORTH = 90; //direction UP//
@@ -72,7 +75,9 @@ osm_shars = 0;
 
 //tilewall collision//
 
-collision_tiles = layer_tilemap_get_id("border_tiles");
+wall_tiles = layer_tilemap_get_id("wall_tiles");
+marsh_pit = layer_tilemap_get_id("marsh_pit");
+icy_slopes = layer_tilemap_get_id("icy_slopes");
 
 //CBplayer ini.data//
 
