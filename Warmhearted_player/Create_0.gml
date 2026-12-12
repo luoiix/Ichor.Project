@@ -44,6 +44,7 @@ S_WEST = 225; //direction DOWN LEFT
 WH_Playermenu = player_mainmenu;
 WHplayerinventory = player_inventory;
 WHplayerequipment = player_equipment;
+WHplayerstats = player_stats;
 
 //WH player equipment//
 
