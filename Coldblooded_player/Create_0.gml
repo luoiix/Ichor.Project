@@ -46,6 +46,7 @@ S_WEST = 225; //direction DOWN LEFT
 Playermenu = player_mainmenu;
 CBplayerinventory = player_inventory;
 CBplayerequipment = player_equipment;
+CBplayerstats = player_stats;
 
 //CB equipment//
 
