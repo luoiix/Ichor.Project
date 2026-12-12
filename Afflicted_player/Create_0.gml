@@ -42,12 +42,13 @@ S_WEST = 225; //direction DOWN LEFT
 AFL_Playermenu = player_mainmenu;
 AFLplayerinventory = player_inventory;
 AFLplayerequipment = player_equipment;
+AFLplayerstats = player_stats;
 
 //AFL player's equipment//
 
-AFL_ARM = "OBSpendant";
-AFL_WEP = "Duelchainedblades"
-AFL_TRK = "Mirrorfragment"
+AFL_ARM = OBSpendant;
+AFL_WEP = Duelchainedblades;
+AFL_TRK = Mirrorfragment;
 
 //testplayer shards//
 
@@ -71,7 +72,9 @@ osm_shars = 0;
 
 //tilewall collision//
 
-collision_tiles = layer_tilemap_get_id("border_tiles");
+wall_tiles = layer_tilemap_get_id("wall_tiles");
+marsh_pit = layer_tilemap_get_id("marsh_tiles");
+icy_slopes = layer_tilemap_get_id("icy_slopes");
 
 //AFLplayer ini.data//
 
@@ -81,17 +84,17 @@ collision_tiles = layer_tilemap_get_id("border_tiles");
     ini_write_real("playerselection", "Afflicted_player", 0);
     ini_write_string("AFLplayername", "Sliver", "Sliver")
     
-    ini_write_real("AFLplayerHP", "Health", 90);
-    ini_write_real("AFLplayerATK", "Attack", 1);
-    ini_write_real("AFLplayerDEF", "Defense", 9);
+    ini_write_real("AFLplayerHP", "Health", global.AFLplayerHP);
+    ini_write_real("AFLplayerATK", "Attack", global.AFLplayerATK);
+    ini_write_real("AFLplayerDEF", "Defense", global.AFLplayerDEF);
     
-    ini_write_real("AFLplayerEXP", "Exeperince", 0);
-    ini_write_real("AFLplayerLV", "Level", 0); 
-    ini_write_real("AFLplayerSHA", "Shards", 0);
+    ini_write_real("AFLplayerEXP", "Exeperince", global.AFLEXP);
+    ini_write_real("AFLplayerLV", "Level", global.AFLplayerLV);
+    ini_write_real("AFLplayerSHA", "Shards", global.AFLshards);
     
-    ini_write_real ("AFLplayerVIT", "Vitality", 9);
-    ini_write_real ("AFLplayerSTA", "Stamina", 3);
-    ini_write_real ("AFLplayerEND", "Endurance", 1);
+    ini_write_real ("AFLplayerVIT", "Vitality", global.AFLplayerVIT);
+    ini_write_real ("AFLplayerSTA", "Stamina", global.AFLplayerSTA);
+    ini_write_real ("AFLplayerEND", "Endurance", global.AFLplayerEND);
     
      ///
     
