@@ -49,9 +49,9 @@ CBplayerequipment = player_equipment;
 
 //CB equipment//
 
-CB_WEP = "";
-CB_ARM = "";
-CB_TRK = "";
+CB_WEP = noone;
+CB_ARM = noone;
+CB_TRK = noone;
 
 //player shards//
 
