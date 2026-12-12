@@ -3,25 +3,27 @@
 playerselection = "WarmHearted";
 WHplayername = "";
 
-WHplayerHP = 90;
-WHplayerATK = 3;
-WHplayerDEF = 1;
+global.WHplayerHP = 90;
+global.WHplayerATK = 3;
+global.WHplayerDEF = 1;
 
-WHplayerVIT = 5;
-WHplayerSTA = 5;
-WHplayerEND = 5;
+global.WHplayerVIT = 5;
+global.WHplayerSTA = 5;
+global.WHplayerEND = 5;
 
-WHPositiveEXP = 0;
-WHNegitiveEXP = 0;
-WHplayerEXP = 0;
+glibal.WHPositiveEXP = 0;
+global.WHNegitiveEXP = 0;
+global.WHplayerEXP = 0;
 
-WHplayerLV = 0;
-WHplayerSha = 0;
+global.WHplayerLV = 0;
 
 //speed varibles//
 
 WHplayerX = 0;
 WHplayery = 0;
+
+global.WH_speed = 2;
+global.WH_stride = 3;
 
 //basic four point direction//
 
@@ -45,32 +47,35 @@ WHplayerequipment = player_equipment;
 
 //WH player equipment//
 
-WH_WEP = "";
-WH_ARM = "";
-WH_TRK = "";
+WH_WEP = noone;
+WH_ARM = noone;
+WH_TRK = noone;
 
 //shards//
 
-brass_shars = 0; 
-bronze_shars = 0;
-copper_shars = 0;
+global.brass_shars = 0; 
+global.bronze_shars = 0;
+global.copper_shars = 0;
 
 /////
-silver_shars = 0;
+global.silver_shars = 0;
+global.sulfa_shars = 0;
 
 /////
-rose_g_shars = 0;
-yellow_g_shars = 0; 
-white_g_shars = 0;
+global.rose_g_shars = 0;
+global.yellow_g_shars = 0; 
+global.white_g_shars = 0;
 
 /////
-plat_shars = 0;
-rhod_shars = 0;
-osm_shars = 0;
+global.plat_shars = 0;
+global.rhod_shars = 0;
+global.osm_shars = 0;
 
-//tilewall collision//
+//tile collision//
 
-collision_tiles = layer_tilemap_get_id("border_tiles");
+wall_tiles = layer_tilemap_get_id("wall_tiles");
+marsh_pit = layer_tilemap_get_id("marsh_pit");
+icy_slopes = layer_tilemap_get_id("icy_slopes");
 
 //WHPlayer ini.data//
 
